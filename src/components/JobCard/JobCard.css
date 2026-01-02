@@ -1,0 +1,46 @@
+.job-card {
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+}
+
+.job-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-card h4 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.company {
+  font-size: 13px;
+  color: #374151;
+  margin-top: 4px;
+}
+
+.location {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #dc2626;
+}

@@ -1,0 +1,25 @@
+.job-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.job-form input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.job-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.job-form button:hover {
+  background: #1e40af;
+}
